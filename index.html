@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ovesh | Cyber Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Inter,sans-serif;
+background:#000;
+color:#eafff6;
+overflow-x:hidden;
+}
+
+/* MATRIX BACKGROUND */
+canvas{
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+/* MAIN */
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* NAV */
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+color:#00ff88;
+font-weight:700;
+}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+flex-wrap:wrap;
+min-height:90vh;
+}
+
+/* IMAGE */
+.hero-img{
+width:340px;
+height:420px;
+border:1px solid rgba(0,255,136,0.3);
+border-radius:16px;
+overflow:hidden;
+background:#05070c;
+}
+
+.hero-img img{
+width:100%;
+height:100%;
+object-fit:contain;
+}
+
+/* TEXT */
+.hero-text{
+flex:1;
+min-width:280px;
+}
+
+h1{
+font-size:48px;
+}
+
+.green{
+color:#00ff88;
+}
+
+.tag{
+color:#9bb7ad;
+}
+
+/* INSTAGRAM */
+.insta{
+margin-top:18px;
+padding:14px;
+border:1px solid rgba(0,255,136,0.3);
+border-radius:12px;
+display:inline-block;
+}
+.insta a{
+color:#00ff88;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+}
+
+/* ABOUT ROW */
+.about{
+display:flex;
+gap:30px;
+align-items:center;
+margin-top:60px;
+flex-wrap:wrap;
+}
+
+.about-box{
+flex:1;
+background:rgba(255,255,255,0.03);
+border:1px solid rgba(0,255,136,0.2);
+padding:18px;
+border-radius:14px;
+line-height:1.6;
+}
+
+/* SKILLS */
+.skills{
+margin-top:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.skill{
+padding:16px;
+border:1px solid rgba(0,255,136,0.2);
+border-radius:12px;
+}
+
+.bar{
+height:6px;
+background:#111;
+border-radius:10px;
+overflow:hidden;
+margin-top:6px;
+}
+
+.fill{
+height:100%;
+background:#00ff88;
+}
+
+/* PROJECTS */
+.projects{
+margin-top:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:15px;
+}
+
+.card{
+padding:16px;
+border:1px solid rgba(0,255,136,0.2);
+border-radius:12px;
+background:rgba(255,255,255,0.03);
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+margin-top:60px;
+color:#777;
+}
+
+</style>
+</head>
+<body>
+
+<!-- MATRIX BACKGROUND -->
+<canvas id="matrix"></canvas>
+
+<div class="container">
+
+<!-- NAV -->
+<div class="nav">
+<div class="logo">OVESH_SEC</div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-text">
+<h1>Hi, I’m <span class="green">Ovesh</span></h1>
+<div class="tag">Cybersecurity • Linux • Networking</div>
+
+<div style="margin-top:10px;color:#00ff88;">
+“You are secure… until someone understands the system.”
+</div>
+
+<div class="insta">
+Connect → <a href="https://instagram.com/im.ovesh" target="_blank">@im.ovesh</a>
+</div>
+</div>
+
+<div class="hero-img">
+<img src="myphoto.jpg" alt="profile">
+</div>
+
+</section>
+
+<!-- ABOUT + IMAGE SIDE -->
+<section class="about">
+
+<div class="hero-img">
+<img src="myphoto.jpg" alt="profile">
+</div>
+
+<div class="about-box">
+<h2 style="color:#00ff88;">About Me</h2>
+<p>
+I am <b>Ovesh Malpura</b>, currently learning cybersecurity, Linux and networking.
+</p>
+<p>
+I love understanding how systems work, how security breaks, and how to build strong digital defense.
+</p>
+<p>
+Goal: Become a skilled ethical hacker & security expert.
+</p>
+<p style="color:#00ff88;">
+Status: Learning • Practicing • Growing
+</p>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+
+<div class="skill">
+Linux
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+Networking
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+Cybersecurity
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+</div>
+
+<div class="skill">
+Web Dev
+<div class="bar"><div class="fill" style="width:70%"></div></div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+
+<div class="card">
+Cyber Portfolio Website
+</div>
+
+<div class="card">
+Linux Practice Lab
+</div>
+
+<div class="card">
+Security Notes
+</div>
+
+</section>
+
+<footer>
+© 2026 Ovesh | Cyber Profile
+</footer>
+
+</div>
+
+<!-- MATRIX JS -->
+<script>
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.height = window.innerHeight;
+canvas.width = window.innerWidth;
+
+let letters = "01OVESHSECURITYHACKER";
+letters = letters.split("");
+
+const fontSize = 14;
+const columns = canvas.width / fontSize;
+
+const drops = [];
+for(let x=0;x<columns;x++)
+drops[x]=1;
+
+function draw(){
+ctx.fillStyle="rgba(0,0,0,0.05)";
+ctx.fillRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="#00ff88";
+ctx.font=fontSize+"px monospace";
+
+for(let i=0;i<drops.length;i++){
+const text = letters[Math.floor(Math.random()*letters.length)];
+ctx.fillText(text,i*fontSize,drops[i]*fontSize);
+
+if(drops[i]*fontSize>canvas.height && Math.random()>0.975)
+drops[i]=0;
+
+drops[i]++;
+}
+}
+setInterval(draw,33);
+</script>
+
+</body>
+</html>
